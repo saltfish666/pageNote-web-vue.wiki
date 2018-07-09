@@ -1,0 +1,2 @@
+- 模板中，{{}} 或者v-** 里面的都是js表达式，而且可以直接使用props，data，computed中的变量
+- methods 中函数this始终绑定当前vue实例 
